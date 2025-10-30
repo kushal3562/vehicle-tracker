@@ -6,7 +6,7 @@ import Map from './Map';
 function App() {
   return (
     <div className="App">
-      <h1>Vehicle Movement on a Map (React Leaflet)</h1>
+      {/* <h1>Vehicle Movement on a Map (React Leaflet)</h1> */}
       <Map />
     </div>
   );
